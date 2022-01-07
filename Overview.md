@@ -1,0 +1,1 @@
+SOAPe is used primarily for testing and analysing EWS.  This documentation is currently a work in progress.
